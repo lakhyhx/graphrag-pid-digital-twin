@@ -1,0 +1,7 @@
+
+STANDARD OPERATING PROCEDURES - INDUSTRIAL REFINERY UNIT
+----------------------------------------------------
+FCC (FLUID CATALYTIC CRACKER): Converts heavy gas oils into lighter, more valuable products like gasoline.
+REFORMING (CATALYTIC REFORMER): Restructures naphtha molecules to increase octane rating.
+ASPHALT (ASPHALT BLOW UNIT): Processes heavy vacuum residuum into commercial asphalt.
+----------------------------------------------------
